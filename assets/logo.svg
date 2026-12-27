@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="NakedInfra Logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#111C35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="44" fill="url(#bg)"/>
+  <rect x="10" y="10" width="220" height="220" rx="36" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+  <!-- Minimalist 3-layer bare-metal stack (Hardware -> NakedHyper/NakedCore -> NakedApps) -->
+  <polygon points="120,46 184,78 120,110 56,78" fill="url(#accent)"/>
+  <polyline points="56,118 120,150 184,118" fill="none" stroke="#38BDF8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+  <polyline points="56,154 120,186 184,154" fill="none" stroke="#7DD3FC" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+  <!-- Inner isolation core dot -->
+  <circle cx="120" cy="78" r="8" fill="#0B1020"/>
+</svg>
