@@ -48,7 +48,7 @@ We replace multi-million-line host operating systems, containers, and GC runtime
 | Project | Role | Current Verification |
 | :--- | :--- | :--- |
 | **[nakeddns](https://github.com/nakedinfra/nakeddns)** | Bare-metal authoritative DNS + RFC 8080 Ed25519 DNSSEC server | **401/401** `gnatprove`, 18/18 tests, CI green |
-| **[nakedquic](https://github.com/nakedinfra/nakedquic)** | Pure-SPARK/Ada + SPARKNaCl QUIC v1/v2, TLS 1.3 & HTTP/3 engine | 4 fuzzing jobs, Linux unit/interop/bench green; `server-engine` & Windows CI being finalized |
+| **[nakedquic](https://github.com/nakedinfra/nakedquic)** | Pure-SPARK/Ada + SPARKNaCl QUIC v1/v2, TLS 1.3 & HTTP/3 engine | Linux & Windows (344/344 + live 1-RTT) green, 4 fuzzers green, 5 SPARK Level 2 shards |
 | **[nakedwebtransport](https://github.com/nakedinfra/nakedwebtransport)** | WebTransport (Extended `CONNECT` + RFC 9297 Datagram) layer over NakedQUIC | **158/158** `gnatprove`, 5/5 live `aioquic` scenarios in QEMU, CI green |
 | **[nakedproxy](https://github.com/nakedinfra/nakedproxy)** | Minimal SPARK L4/L7 edge & reverse proxy on NakedCore | Unit suite & CI green |
 
