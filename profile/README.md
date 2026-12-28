@@ -35,7 +35,7 @@ We replace multi-million-line host operating systems, containers, and GC runtime
 | Project | Role | Current Verification |
 | :--- | :--- | :--- |
 | **[nakedcore](https://github.com/nakedinfra/nakedcore)** | Freestanding zero-OS runtime (`x86-64` & `ARM64` W^X, SMP, TCP/UDP, `Chunk_Slab`) | GNATprove clean, bare-metal & QEMU CI green |
-| **[nakedhyper](https://github.com/nakedinfra/nakedhyper)** | Type-1 separation hypervisor (Stage-2/NPT `W^X`, dedicated + fractional CPU, `NakedBus`, `STAGE_*` ELF64 validator) | TLA+ & QEMU (`x86-64` & `ARM64`) green; `tcb-minimization` ratchet enforced |
+| **[nakedhyper](https://github.com/nakedinfra/nakedhyper)** | Type-1 separation hypervisor (Stage-2/NPT `W^X`, dedicated + fractional CPU, `NakedBus`, `STAGE_*` ELF64 validator) | **16-unit SPARK (0 unproved, 0 justified)**, TLA+, `tcb-minimization` & QEMU CI green |
 
 #### Multi-Language ABI & WebAssembly
 | Project | Role | Current Verification |
